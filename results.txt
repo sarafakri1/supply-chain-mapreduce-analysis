@@ -1,0 +1,3 @@
+cosmetics	Total Products Sold: 11481, Total Revenue: 159421.14, Average Manufacturing Cost: 42.27
+haircare	Total Products Sold: 13644, Total Revenue: 172752.34, Average Manufacturing Cost: 49.08
+skincare	Total Products Sold: 21602, Total Revenue: 244314.67, Average Manufacturing Cost: 50.04
